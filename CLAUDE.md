@@ -20,3 +20,4 @@ Current rule files:
 - `augment/computer-vision-pytorch/RULES.md`
 - `augment/dfir-incident-response/RULES.md`
 - `first-round-story/RULES.md`
+- `call-stories/RULES.md`
