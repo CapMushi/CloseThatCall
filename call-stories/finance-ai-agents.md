@@ -33,9 +33,9 @@
    - Variance work went from 3 days a month to about half a day.
 
 7. **Build 3 (Automate): help with the close, and a small forecast.**
-   - A simple **anomaly model** (Isolation Forest, which flags entries that look unlike the rest) scores every journal entry. It once caught a $90K accrual (an expense booked before the bill arrives) posted twice.
-   - The AI then **drafts** the explanation for every account that moved more than 10%, and **Megan Torres's controllership team approves** each one. AI never posts anything in NetSuite.
-   - For treasury, Hannah Brooks got a **13-week cash forecast** trained on three years of customer payments, replacing a weekly spreadsheet.
+   - **Catching mistakes:** a small **anomaly model** (Isolation Forest) checks every entry in the books and flags anything unusual. Once, it caught the same $90K expense entered twice.
+   - **Drafting the "why":** when an account changes more than 10% from last month, the AI writes a first draft of the reason. **Megan Torres's accounting team** reads and approves each one. The AI never changes anything in NetSuite.
+   - **Cash forecast:** for treasury, I built a simple model that predicts our cash for the next 13 weeks, using three years of customer payments. Hannah Brooks used to do this in a spreadsheet every week.
 
    Close went from 8 days to 5.
 
